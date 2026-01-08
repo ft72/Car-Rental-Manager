@@ -4,33 +4,13 @@
 This repository contains the code for a Full stack car rental website with 3 modules User,Admin,Vendor . The project is divided into Client  and  backend 
 
 
-## Installation
-
-Clone Rent a Ride
-
-```bash
-https://github.com/jeevan-aj/Rent-a-Ride.git
-```
-
-Install node modules
-
-```bash
-  cd backend
-  npm install
-  npm run dev
-```
-```bash
-  cd client
-  npm install
-  npm run dev
-```
 
     
 ## Tech Stack
 
 **Client:** React, Javascript, Redux Toolkit, Material Ui, TailwindCSS, React Toast 
 
-**Server:** Express.js, Mongodb, Cloudinary, Nodemailer , Multer
+**Server:** Express.js, Mongodb
 
 **Deployed frontend and backend  On AWS ec2, Nginx as Reverse Proxy ,Cloudflare as Dns resolver ,Used Pm2 for uptime**
 
